@@ -11,7 +11,7 @@ Meu nome é Maria Luiza e sou estudante do curso Técnico Integrado em Eletrôni
 - 🏫 **Formação:** Atualmente, cursando o 1º ano do Técnico Integrado em Eletrônica no IFPI Teresina Central.
 - 📡 **Foco de Estudos:** Internet das Coisas (IoT), Sistemas Embarcados e Lógica de Programação 
 - 🤖 **Projetos:** Integrante do **LABIRAS(Laboratório de Automação, Robótica e Sistemas Inteligentes)** no qual  desenvolvo, muitas vezes em equipe, projetos que combinam hardware e software
-- 🏆 **Olimpíadas do Conhecimento:** Participante ativa de olimpíadas acadêmicas
+- 🏆 **Olimpíadas do Conhecimento:** Participante ativa de olimpíadas acadêmicas, com medalha de bronze nacional e prata regional na OBMEP; bronze na OBG; bronze na Olimpíada Mandacaru de Matemática e Menção Honrosa na ONEE.
 
 ---
 
@@ -25,7 +25,7 @@ Meu nome é Maria Luiza e sou estudante do curso Técnico Integrado em Eletrôni
 
 ---
 
-## 💻 Linguagens de Programação Usadas
+## 💻 Linguagens de Programação Usadas/Aprendendo
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" />
